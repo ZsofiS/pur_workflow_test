@@ -23,10 +23,6 @@ WORKDIR /app
 # Copy package definitions
 COPY package*.json ./
 
-# Read credentials from the OpenShift source secret
-COPY .build-secrets/token /tmp/npm-token
-COPY .build-secrets/email /tmp/npm-email
-
 # Configure npm and install dependencies
 RUN NPM_TOKEN=$(cat /tmp/npm-token) \
  && NPM_EMAIL=$(cat /tmp/npm-email) \
