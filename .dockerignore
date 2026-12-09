@@ -4,3 +4,4 @@ dist
 .npmrc
 src/data/credentials.json
 *.log
+.build-secrets
